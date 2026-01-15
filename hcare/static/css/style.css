@@ -1,0 +1,23 @@
+li:hover{
+    background-color: #1b24d8f0;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow-y: auto;
+}
+
+/* main content scrolling */
+.main-content {
+    min-height: calc(100vh - 120px); /* navbar + footer space */
+    padding: 20px;
+    overflow-y: auto;
+}
+
+
+body {
+    padding-bottom: 60px; /* footer height */
+}

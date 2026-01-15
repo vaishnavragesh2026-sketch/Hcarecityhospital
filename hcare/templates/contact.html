@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block title %}
+Contact Us
+{% endblock %}
+
+{% block content %}
+
+<!-- PAGE TITLE -->
+<div class="container my-4">
+    <h1 class="fw-bold">CONTACT US</h1>
+    <p class="text-muted">We’d love to hear from you. Please reach out anytime.</p>
+</div>
+
+<!-- CONTACT SECTION -->
+<section class="container my-5">
+    <div class="row">
+
+        <!-- CONTACT INFO -->
+        <div class="col-md-5 mb-4">
+            <h4>City Hospital</h4>
+            <p class="text-muted">
+                Providing quality healthcare with compassion and excellence.
+            </p>
+
+            <ul class="list-unstyled">
+                <li class="mb-2">📍 <strong>Address:</strong> City Hospital, Main Road, Kerala</li>
+                <li class="mb-2">📞 <strong>Phone:</strong> +91 98765 43210</li>
+                <li class="mb-2">📧 <strong>Email:</strong> cityhospital@gmail.com</li>
+                <li class="mb-2">⏰ <strong>Emergency:</strong> 24/7 Available</li>
+            </ul>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="col-md-7">
+            <div class="card shadow-sm p-4">
+                <h4 class="mb-3">Send Us a Message</h4>
+                {% if success %}
+                 <div class="alert alert-success">
+                   ✅ Thank you! Your message has been sent successfully.
+                 </div>
+                {% endif %}
+
+                <form method="post">
+                    {% csrf_token %}
+
+                    <div class="mb-3">
+                        <label class="form-label">Your Name</label>
+                        <input type="text" class="form-control" name="name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-control" name="email" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Subject</label>
+                        <input type="text" class="form-control" name="subject">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="4" name="message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- GOOGLE MAP (OPTIONAL) -->
+<section class="container-fluid px-0 mt-5">
+    <iframe
+        src="https://www.google.com/maps?q=Kerala&output=embed"
+        width="100%"
+        height="300"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+</section>
+
+{% endblock %}

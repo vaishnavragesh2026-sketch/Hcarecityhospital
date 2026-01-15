@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{%block title%}
+ booking SUCCESS
+{% endblock %}
+
+
+{% block content%}
+
+<div class="container w-50 bg-light p-4 my-5 rounded text-center">
+    <h2 class="text-success">Your appointment has been successfully booked!</h2>
+    <div class="alert alert-primary" role="alert">
+        we have received your booking request. You will be contacted shortly with further details.
+      </div>
+    <p>Thank you for choosing our healthcare services. We look forward to seeing you on your appointment date.</p>
+    <a href="{% url 'home' %}" class="btn btn-primary mt-3">Return to Home</a>
+</div>    
+{% endblock%}

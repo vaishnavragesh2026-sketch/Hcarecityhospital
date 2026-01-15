@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}
+Departments
+{% endblock %}
+
+{% block content %}
+
+<div class="container my-5">
+
+    <h1 class="text-center mb-4">Our Departments</h1>
+    <p class="text-center text-muted mb-5">
+        We provide specialized healthcare services across multiple departments
+    </p>
+
+    <div class="row">
+        {% for dep in departments %}
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title fw-bold">{{ dep.dep_name }}</h5>
+                    <p class="card-text text-muted">
+                        {{ dep.dep_description }}
+                    </p>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+</div>
+
+{% endblock %}

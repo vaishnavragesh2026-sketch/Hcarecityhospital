@@ -1,0 +1,184 @@
+{% extends "base.html" %}
+
+{%block title%}
+ HOME
+{% endblock %}
+
+
+{% block content%}
+
+{% load static %}
+<div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="{% static 'images/car1.jpg' %}" class="d-block w-100" alt="...">
+      
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="{% static 'images/car2.jpg' %}" class="d-block w-100" alt="...">
+      
+    </div>
+    <div class="carousel-item">
+      <img src="{% static 'images/car3.jpg' %}" class="d-block w-100" alt="...">
+      
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+
+
+
+<section class="container my-5">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <h2>Welcome to City Hospital</h2>
+            <p class="text-muted">
+                City Hospital is a multi-specialty healthcare center providing
+                quality treatment with advanced technology and experienced doctors.
+            </p>
+            <a href="{% url 'booking' %}" class="btn btn-primary mt-2">
+                Book Appointment
+            </a>
+        </div>
+        <div class="col-md-6 text-center">
+            <img src="{% static 'images/hospital.jpg' %}"
+                 class="img-fluid rounded"
+                 alt="Hospital">
+        </div>
+    </div>
+</section>
+
+
+
+<section class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Our Departments</h2>
+        <div class="row text-center">
+
+            <div class="col-md-3 mb-3">
+                <div class="card p-3 shadow-sm h-100">
+                    <h5>Cardiology</h5>
+                    <p class="text-muted">Heart care & diagnostics</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <div class="card p-3 shadow-sm h-100">
+                    <h5>Neurology</h5>
+                    <p class="text-muted">Brain & nerve treatment</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <div class="card p-3 shadow-sm h-100">
+                    <h5>Orthopedics</h5>
+                    <p class="text-muted">Bone & joint care</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <div class="card p-3 shadow-sm h-100">
+                    <h5>General Medicine</h5>
+                    <p class="text-muted">Primary healthcare services</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="container my-5">
+    <h2 class="text-center mb-4">Why Choose City Hospital?</h2>
+    <div class="row text-center">
+
+        <div class="col-md-3">
+            <h5>👨‍⚕️ Expert Doctors</h5>
+            <p class="text-muted">Qualified & experienced professionals</p>
+        </div>
+
+        <div class="col-md-3">
+            <h5>🏥 Modern Equipment</h5>
+            <p class="text-muted">Advanced medical technology</p>
+        </div>
+
+        <div class="col-md-3">
+            <h5>⏰ 24/7 Emergency</h5>
+            <p class="text-muted">Always available for emergencies</p>
+        </div>
+
+        <div class="col-md-3">
+            <h5>💙 Patient Care</h5>
+            <p class="text-muted">Compassionate & personal care</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<section class="bg-primary text-white text-center py-5">
+    <div class="container">
+        <h2>Need Medical Assistance?</h2>
+        <p>Book your appointment with our specialists today</p>
+        <a href="{% url 'booking' %}" class="btn btn-light mt-3">
+            Book Appointment
+        </a>
+    </div>
+</section>
+
+
+
+
+
+
+<section class="container my-5">
+    <div class="row text-center">
+        <div class="col-md-3">
+            <h3>25+</h3>
+            <p>Doctors</p>
+        </div>
+        <div class="col-md-3">
+            <h3>10+</h3>
+            <p>Departments</p>
+        </div>
+        <div class="col-md-3">
+            <h3>1500+</h3>
+            <p>Happy Patients</p>
+        </div>
+        <div class="col-md-3">
+            <h3>24/7</h3>
+            <p>Emergency</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+ 
+{% endblock%}

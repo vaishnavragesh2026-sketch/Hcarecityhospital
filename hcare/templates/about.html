@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+
+{% block title %}
+About
+{% endblock %}
+
+{% block content %}
+
+<!-- PAGE TITLE -->
+<div class="container my-4">
+    <h1 class="fw-bold">ABOUT US</h1>
+</div>
+
+<!-- INTRODUCTION SECTION -->
+<section class="container my-5">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <h2>Welcome to City Hospital</h2>
+            <p class="text-muted">
+                City Hospital is a trusted multi-specialty healthcare center providing
+                quality medical services with modern technology and experienced doctors.
+                Our focus is on patient safety, comfort, and satisfaction.
+            </p>
+        </div>
+        <div class="col-md-6 text-center">
+            <!-- Optional Image -->
+            <!-- <img src="/static/images/hospital.jpg" class="img-fluid rounded" alt="Hospital"> -->
+        </div>
+    </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section class="bg-light py-5">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-6">
+                <h3>Our Mission</h3>
+                <p class="text-muted">
+                    To provide affordable, compassionate, and high-quality healthcare
+                    services to every patient.
+                </p>
+            </div>
+            <div class="col-md-6">
+                <h3>Our Vision</h3>
+                <p class="text-muted">
+                    To become a leading healthcare provider known for excellence,
+                    innovation, and patient-centered care.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="container my-5">
+    <h2 class="text-center mb-4">Why Choose City Hospital?</h2>
+    <div class="row text-center">
+        <div class="col-md-3 mb-3">
+            <h5>👨‍⚕️ Expert Doctors</h5>
+            <p class="text-muted">Highly qualified medical professionals</p>
+        </div>
+        <div class="col-md-3 mb-3">
+            <h5>🏥 Modern Facilities</h5>
+            <p class="text-muted">Advanced medical equipment & technology</p>
+        </div>
+        <div class="col-md-3 mb-3">
+            <h5>⏰ 24/7 Emergency</h5>
+            <p class="text-muted">Round-the-clock emergency services</p>
+        </div>
+        <div class="col-md-3 mb-3">
+            <h5>💙 Patient Care</h5>
+            <p class="text-muted">Personalized and compassionate care</p>
+        </div>
+    </div>
+</section>
+
+<!-- STATISTICS SECTION -->
+<section class="bg-light py-5">
+    <div class="container">
+        <div class="row text-center">
+
+            <div class="col-md-3 mb-3">
+                <h2 class="counter fw-bold" data-target="25">0</h2>
+                <p class="text-muted">Expert Doctors</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <h2 class="counter fw-bold" data-target="10">0</h2>
+                <p class="text-muted">Departments</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <h2 class="counter fw-bold" data-target="1500">0</h2>
+                <p class="text-muted">Happy Patients</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <h2 class="counter fw-bold" data-target="24">0</h2>
+                <p class="text-muted">Hours Emergency</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- COUNTER SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const counters = document.querySelectorAll('.counter');
+
+    counters.forEach(counter => {
+        const updateCount = () => {
+            const target = +counter.getAttribute('data-target');
+            const count = +counter.innerText;
+            const increment = target / 200;
+
+            if (count < target) {
+                counter.innerText = Math.ceil(count + increment);
+                setTimeout(updateCount, 10);
+            } else {
+                counter.innerText = target;
+            }
+        };
+        updateCount();
+    });
+});
+</script>
+
+{% endblock %}
